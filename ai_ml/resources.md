@@ -41,4 +41,5 @@ Modern robotics increasingly uses deep learning for perception, reinforcement le
 - [openvla/openvla](https://github.com/openvla/openvla) — Generalist Vision-Language-Action model
 - [real-stanford/diffusion_policy](https://github.com/real-stanford/diffusion_policy) — Visuomotor policy learning via action diffusion
 - [tonyzhaozh/act](https://github.com/tonyzhaozh/act) — Action Chunking with Transformers (ALOHA)
+- [fendouai/awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) — English and Chinese reference with links to robot-learning models, software, datasets and benchmarks
 - [DLR-RM/stable-baselines3](https://github.com/DLR-RM/stable-baselines3) — PyTorch reinforcement learning algorithms
